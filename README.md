@@ -5,8 +5,6 @@ An Arduino device that guides physiotherapy patients through their exercises at 
 Built for ECE 198 at the University of Waterloo, in response to CCCARE's remote (at-home) care challenge.
 
 
-![The device](images/device.jpg)
-
 ## How it works
 
 1. The patient follows 8 exercises on the OLED screen and rates pain and difficulty from 0 to 10 with a potentiometer.
