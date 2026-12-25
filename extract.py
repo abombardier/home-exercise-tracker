@@ -48,13 +48,15 @@ try:
                 continue
             if(line == "END"):
                 got_end = True
+                save_rows(rows)
+                arduino.write(b"OK")
+                arduino.flush()
                 break
             values = line.split(",")
             if len(values) == 5: #make sure that the result has 5 columns
                 rows.append(values)
     
-    if(got_end == True): #save only if full export is good
-        save_rows(rows)
+    if(got_end == True):
         print(f"Received {len(rows)} entries")
     else:
         print("The export did not finish")
